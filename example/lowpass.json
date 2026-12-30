@@ -1,0 +1,204 @@
+{
+  "name": "lowpass",
+  "variables": {},
+  "components": [
+    {
+      "name": "P1",
+      "type": "PORT",
+      "nodes": [
+        "in",
+        "0"
+      ],
+      "params": {
+        "Num": "1"
+      }
+    },
+    {
+      "name": "P2",
+      "type": "PORT",
+      "nodes": [
+        "out",
+        "0"
+      ],
+      "params": {
+        "Num": "2"
+      }
+    },
+    {
+      "name": "L1",
+      "type": "L",
+      "nodes": [
+        "in",
+        "out"
+      ],
+      "params": {
+        "L": "10nH"
+      }
+    },
+    {
+      "name": "C1",
+      "type": "C",
+      "nodes": [
+        "out",
+        "0"
+      ],
+      "params": {
+        "C": "2pF"
+      }
+    }
+  ],
+  "analyses": [
+    {
+      "name": "SP1",
+      "type": "sp",
+      "params": {
+        "start": "10MHz",
+        "stop": "5GHz",
+        "step": null,
+        "points": 200
+      }
+    }
+  ],
+  "undo": [
+    {
+      "variables": {},
+      "components": [],
+      "analyses": []
+    },
+    {
+      "variables": {},
+      "components": [
+        {
+          "name": "P1",
+          "type": "PORT",
+          "nodes": [
+            "in",
+            "0"
+          ],
+          "params": {
+            "Num": "1"
+          }
+        }
+      ],
+      "analyses": []
+    },
+    {
+      "variables": {},
+      "components": [
+        {
+          "name": "P1",
+          "type": "PORT",
+          "nodes": [
+            "in",
+            "0"
+          ],
+          "params": {
+            "Num": "1"
+          }
+        },
+        {
+          "name": "P2",
+          "type": "PORT",
+          "nodes": [
+            "out",
+            "0"
+          ],
+          "params": {
+            "Num": "2"
+          }
+        }
+      ],
+      "analyses": []
+    },
+    {
+      "variables": {},
+      "components": [
+        {
+          "name": "P1",
+          "type": "PORT",
+          "nodes": [
+            "in",
+            "0"
+          ],
+          "params": {
+            "Num": "1"
+          }
+        },
+        {
+          "name": "P2",
+          "type": "PORT",
+          "nodes": [
+            "out",
+            "0"
+          ],
+          "params": {
+            "Num": "2"
+          }
+        },
+        {
+          "name": "L1",
+          "type": "L",
+          "nodes": [
+            "in",
+            "out"
+          ],
+          "params": {
+            "L": "10nH"
+          }
+        }
+      ],
+      "analyses": []
+    },
+    {
+      "variables": {},
+      "components": [
+        {
+          "name": "P1",
+          "type": "PORT",
+          "nodes": [
+            "in",
+            "0"
+          ],
+          "params": {
+            "Num": "1"
+          }
+        },
+        {
+          "name": "P2",
+          "type": "PORT",
+          "nodes": [
+            "out",
+            "0"
+          ],
+          "params": {
+            "Num": "2"
+          }
+        },
+        {
+          "name": "L1",
+          "type": "L",
+          "nodes": [
+            "in",
+            "out"
+          ],
+          "params": {
+            "L": "10nH"
+          }
+        },
+        {
+          "name": "C1",
+          "type": "C",
+          "nodes": [
+            "out",
+            "0"
+          ],
+          "params": {
+            "C": "2pF"
+          }
+        }
+      ],
+      "analyses": []
+    }
+  ],
+  "redo": []
+}
